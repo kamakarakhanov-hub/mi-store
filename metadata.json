@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi Mi-Store & Mall Interactive Map",
+  "description": "Интерактивная карта и презентация магазинов Xiaomi mi-store и приоритетных торговых центров России с аналитикой и редактированием.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
